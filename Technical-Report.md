@@ -4,8 +4,9 @@ Nathaniel Ballinger, Eitan Yarmush, Keith Wong, Abhi Rathod, Christopher Collier
 
 Use Cases: 
   User is interested specs for a specific game (platform, year, franchise)
-  User is interested in finding a game with a specific player perspective
-  User is interested in finding a game with a specific genre
+  User is interested in finding birthday of a specific character
+  User is interested in seeing which games a character appears in
+  User is interested 
 
 Front End Tools: 
   AngularJS
