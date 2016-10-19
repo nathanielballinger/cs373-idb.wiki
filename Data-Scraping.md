@@ -2,5 +2,13 @@ Our data is being pulled from the [Giant Bomb API](http://www.giantbomb.com/api/
 
 **Code snippet to generate JSON files**
 
-[[dev/static/img/Screen Shot 2016-10-19 at 5.30.16 PM.png]]
+![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/static/img/Screen%20Shot%202016-10-19%20at%205.30.16%20PM.png)
+
+The API key is stored as a variable (not shown). In order to figure out which pillars and categories we decided from [here](http://www.giantbomb.com/api/documentation#toc-0-5). We repeated a similar process for characters and platforms. 
+
+After a few [Visual Studio](https://www.visualstudio.com/) commands to pretty up the code, our JSON files looked as such:
+
+**Our JSON files from our GET Requests**
+
+![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/static/img/Screen%20Shot%202016-10-19%20at%205.52.27%20PM.png)
 
