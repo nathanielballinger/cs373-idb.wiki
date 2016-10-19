@@ -1,0 +1,5 @@
+We use [Travis CI](https://travis-ci.org/) for the continuous integration of our public repo so that it would do automatic builds for us on every push. We have our slack account integrated into .travis.yml so that will be notified of the status of our builds. This ensures that our deployed code is functional. Our .travis.yml is currently modified only slightly beyond that which we have used for previous projects but we will need to continue to modify it for each phase. 
+
+To create our diagram representing the columns of our pillars and the relationships between all of them, we are using [http://yuml.me/](yUML) to generate our UML files. Here you can see our UML diagram which outlines the relationship between all of the pillars. There is a many-to-many relationship between all of the pillar combinations (platforms - characters, platforms - games, games - characters).
+
+We are documenting our API using [Apiary](https://apiary.io/). This will make it easy for anybody to navigate the facets of our API more easily. 
