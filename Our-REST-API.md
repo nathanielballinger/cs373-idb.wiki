@@ -1,6 +1,6 @@
-**NOTE: Our team is hard at work to bring the RESTful API to life. Stay tuned!**
+**NOTE: Our team is hard at work to bring the [RESTful API](http://searchcloudstorage.techtarget.com/definition/RESTful-API) to life. Stay tuned!**
 
-Our goal at Team KANCE is to provide you will all of the information that you desire how you want it and as efficiently as possible. In order to do this, we are building a RESTful API for you, the client. Via an HTTP GET request, you can receive a JSON object containing all of the data that pertains to your favorite character, game, or platform. We are in the beginning stages of designing this API but here is a json example that you can expect in the future:
+Our goal at Team KANCE is to provide you will all of the information that you desire how you want it and as efficiently as possible. In order to do this, we are building a RESTful API for you, the client. Via an [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) GET request, you can receive a [JSON](http://www.json.org/) object containing all of the data that pertains to your favorite character, game, or platform. We are in the beginning stages of designing this API but here is a json example that you can expect in the future:
     
     `[
             {
