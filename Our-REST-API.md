@@ -29,3 +29,5 @@ Our goal at Team KANCE is to provide you will all of the information that you de
                 
             }
         ]`
+
+We will be documenting our API using [Apiary](https://apiary.io/)
