@@ -12,3 +12,7 @@ After a few [Visual Studio](https://www.visualstudio.com/) commands to pretty up
 
 ![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/static/img/Screen%20Shot%202016-10-19%20at%205.52.27%20PM.png)
 
+This is only a small portion of the JSON snippet for a single game, but the rest can be inferred from above. 
+
+With this data we can parse the JSON file to acquire the parts that we need and insert them into the HTML Web Page.
+
