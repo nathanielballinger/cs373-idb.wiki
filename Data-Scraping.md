@@ -2,5 +2,5 @@ Our data is being pulled from the [Giant Bomb API](http://www.giantbomb.com/api/
 
 **Code snippet to generate JSON files**
 
-[[static/img/Screen Shot 2016-10-19 at 5.30.16 PM.png]]
+[[dev/static/img/Screen Shot 2016-10-19 at 5.30.16 PM.png]]
 
