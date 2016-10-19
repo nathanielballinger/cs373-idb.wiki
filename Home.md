@@ -20,3 +20,7 @@
 * Games
 * Characters
 * Platforms
+
+**RESTful API**
+***
+*http://www.giantbomb.com/api/documentation#toc-0-5
