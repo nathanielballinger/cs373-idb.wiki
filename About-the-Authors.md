@@ -1,6 +1,6 @@
 **Eitan Yarmush**  
 
-Eitan Yarmush is a 5th year Computer Science Major from UT. He enjoys playing video games, as well as exercising, and reading. He am an experienced web dev, and aspiring sandwich conniseur
+Eitan Yarmush is a 5th year Computer Science Major from UT. He enjoys playing video games, as well as exercising, and reading. He is an experienced web developer, and aspiring sandwich connoisseur
 
 **Christopher Collier**  
 
@@ -8,7 +8,7 @@ Chris is a 5th year computer science major from UT. He enjoys playing music, run
 
 **Keith Wong**   
 
-Keith is a 4th year computer science major from UT. He enjoys eating good food, playing videogames, and hanging out with friends.
+Keith is a 4th year computer science major from UT. He enjoys eating good food, playing video games, and hanging out with friends.
 
 **Abhi Rathod**
 
