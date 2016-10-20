@@ -2,7 +2,7 @@ Our data is being pulled from the [Giant Bomb API](http://www.giantbomb.com/api/
 
 **Code snippet to generate JSON files**
 
-![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/static/img/Screen%20Shot%202016-10-19%20at%205.30.16%20PM.png)
+![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/app/static/img/Screen%20Shot%202016-10-19%20at%205.30.16%20PM.png)
 
 The API key is stored as a variable (not shown). In order to figure out which pillars and categories we decided from [here](http://www.giantbomb.com/api/documentation#toc-0-5). We repeated a similar process for characters and platforms. 
 
@@ -10,7 +10,7 @@ After a few [Visual Studio](https://www.visualstudio.com/) commands to pretty up
 
 **Our JSON files from our GET Requests**
 
-![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/static/img/Screen%20Shot%202016-10-19%20at%205.52.27%20PM.png)
+![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/app/static/img/Screen%20Shot%202016-10-19%20at%205.52.27%20PM.png)
 
 This is only a small portion of the JSON snippet for a single game, but the rest can be inferred from above. 
 
