@@ -1,0 +1,1 @@
+Eitan talk about all this stuff here. I'm currently at ~2000 words so if you can milk this for 500 that would be great
