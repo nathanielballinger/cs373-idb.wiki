@@ -50,7 +50,7 @@ myApp.config(['$routeProvider',
              });
     }]);
 ```
-The code above is the router. Angular accesses the url to figure out which webpage is being fetched and our application makes decision based on that url. The next step when a URL is called is the associated controller. Let's take for example `platforms`. Platforms is tied to a controller platformsCtrl which is Angular's method of binding data to the HTML file. 
+The code above is the router. Angular accesses the url to figure out which webpage is being fetched and our application makes decision based on that url. The next step when a URL is called is the associated controller. Let's take for example `platforms`. Platforms is tied to a controller platformsCtrl which is Angular's method of binding data to the HTML file. Below is the controller:
 
 ```javascript
 myApp.controller('platformsCtrl', function($scope, $http){
@@ -61,11 +61,35 @@ myApp.controller('platformsCtrl', function($scope, $http){
         console.log($scope.platforms)
     })
 
-    $scope.info = {};
-
-
-    $scope.init = function() {
-        console.log("Hello World from platforms");
-    }
 })
+```
+The controller upon being called, which happens when the web page is visited, makes an API call to our server for the list of all platforms and attaches it to the `$scope.platforms` variable. `$scope` is one of the most important aspects of Angular and allows our HTML file to access the data we have just brought back through the controller. The next step is to look at how this takes place in the html
+
+```html
+<div data-ng-controller="platformsCtrl" data-ng-init="init()" class="container">
+    <h1 align="center">Platforms</h1>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>#</th>
+                <td>Name</td>
+                <td>Release Date</td>
+                <td>Company</td>
+                <td>Starting Price</td>
+                <td>Abbreviation</td>
+            </tr>            
+        </thead>
+        <tbody>
+            <tr ng-repeat="x in platforms track by $index">
+                <td>{{$index + 1}}</td>
+                <td><a href="/#/platform/{{+x.id}}">{{ x.name }}</a></td>
+                <td>{{ x.release_date }}</td>
+                <td>{{ x.company.name }}</td>
+                <td>{{ x.original_price }}</td>
+                <td>{{ x.abbreviation }}</td>
+            </tr>
+        </tbody>
+
+    </table>
+</div>
 ```
