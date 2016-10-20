@@ -93,3 +93,6 @@ The controller upon being called, which happens when the web page is visited, ma
     </table>
 </div>
 ```
+Now that we have our controller for the page, our HTML ties into the controller and we are able to use the variable that we created earlier with the data we gathered from our backend. Any code within {{}} represents Angular code. ng-repeat is another angular concept which allows us to display recurring HTML for each item in the list, in this case the list of platforms. 
+
+##Flask (Our Restful API)
