@@ -1,4 +1,4 @@
-For our Back End we are using [Flask](http://flask.pocoo.org/) in conjunction with SQLAlchemy. For phase 1 we are using Flask to route the GET requests the API and returning a JSON object containing the requested information. We currently have 7 `@app.route` functions:  
+For phase 1 we are using Flask to route the GET requests the API and returning a JSON object containing the requested information. We currently have 7 `@app.route` functions:  
 
 1. "/"  
 
