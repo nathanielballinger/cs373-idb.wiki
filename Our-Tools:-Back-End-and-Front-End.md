@@ -7,6 +7,6 @@ This revolution took another gaint leap forward with the advent of new technolog
 
 
 ##AngularJS (The love-hate relationship)
-![Angular Image](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjrtdi30enPAhVCOiYKHcYSAnoQjRwIBw&url=https%3A%2F%2Fwww.devbattles.com%2Fen%2Fsand%2Fpost-1804-Top_10_developer_mistakes_on_AngularJS&psig=AFQjCNFidbPUHY_4Q8WGeDapimACTEGXfg&ust=1477061543179599)
+![](https://devbattles.r.worldssl.net/images/upload/sand/2015-09/1443090213.jpg)
 
 When our website is called, Flask serves the initial index.html file, but after that Angular takes care of everything. This means that essentially our entire website is housed in the index.html file, as flask is not giving the user any more files, and Angular does not have the power to get more html files from the server. Angular uses Javascript to route by switching out the html being displayed to give the appearance of switching web pages while actually staying on the same HTML file. 
