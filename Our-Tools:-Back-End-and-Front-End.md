@@ -10,3 +10,40 @@ This revolution took another gaint leap forward with the advent of new technolog
 ![](https://devbattles.r.worldssl.net/images/upload/sand/2015-09/1443090213.jpg)
 
 When our website is called, Flask serves the initial index.html file, but after that Angular takes care of everything. This means that essentially our entire website is housed in the index.html file, as flask is not giving the user any more files, and Angular does not have the power to get more html files from the server. Angular uses Javascript to route by switching out the html being displayed to give the appearance of switching web pages while actually staying on the same HTML file. 
+`myApp.config(['$routeProvider',
+     function($routeProvider) {
+         $routeProvider.
+             when('/', {
+                 templateUrl: '../static/partials/splash.html',
+             }).
+             when('/about', {
+                 templateUrl: '../static/partials/about.html',
+             }).
+             when('/games', {
+                 templateUrl: '../static/partials/games.html',
+                 controller: 'gamesCtrl'
+             }).
+             when('/platforms', {
+                 templateUrl: '../static/partials/platforms.html',
+                 controller: 'platformsCtrl',
+             }).
+             when('/characters', {
+                 templateUrl: '../static/partials/characters.html',
+                 controller: 'charactersCtrl',
+             }).
+             when('/game/:id', {
+                 templateUrl: '../static/partials/game.html',
+                 controller: 'gameCtrl',
+             }).
+             when('/character/:id', {
+                 templateUrl: '../static/partials/character.html',
+                 controller: 'characterCtrl',
+             }).
+             when('/platform/:id', {
+                 templateUrl: '../static/partials/platform.html',
+                 controller: 'platformCtrl',
+             }).
+             otherwise({
+                 redirectTo: '/'
+             });
+    }]);`
