@@ -1,6 +1,6 @@
 **Eitan Yarmush**  
 
-Eitan Yarmush is a 5th year Computer Science Major from UT. He enjoys playing video games, as well as exercising, and reading. I am an experienced web dev, and aspiring sandwich conniseur
+Eitan Yarmush is a 5th year Computer Science Major from UT. He enjoys playing video games, as well as exercising, and reading. He am an experienced web dev, and aspiring sandwich conniseur
 
 **Christopher Collier**  
 
@@ -13,4 +13,8 @@ Keith is a 4th year computer science major from UT. He enjoys eating good food, 
 **Abhi Rathod**
 
 Abhi is a 4th year Computer Science major at University of Texas at Austin. He enjoys playing games, hanging out with friends and karaoke nights.
+
+**Nathaniel Ballinger**
+
+Nathaniel is a 4th year Computer Science major at University of Texas at Austin. He is pursuing a career as a game developer, and loves composing music as a hobby. 
 
