@@ -51,3 +51,21 @@ myApp.config(['$routeProvider',
     }]);
 ```
 The code above is the router. Angular accesses the url to figure out which webpage is being fetched and our application makes decision based on that url. The next step when a URL is called is the associated controller. Let's take for example `platforms`. Platforms is tied to a controller platformsCtrl which is Angular's method of binding data to the HTML file. 
+
+```javascript
+myApp.controller('platformsCtrl', function($scope, $http){
+
+    $http.get("/getPlatformTable")
+    .then(function (response) {
+        $scope.platforms = response.data;
+        console.log($scope.platforms)
+    })
+
+    $scope.info = {};
+
+
+    $scope.init = function() {
+        console.log("Hello World from platforms");
+    }
+})
+```
