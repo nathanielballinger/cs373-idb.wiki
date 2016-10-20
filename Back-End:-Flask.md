@@ -21,11 +21,11 @@ There are two types of GET requests:
  
 * A GET request for an entire pillar of information. Here we are using the Platform Table as an example:
 
-![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/static/img/Screen%20Shot%202016-10-19%20at%207.06.45%20PM.png)
+![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/app/static/img/Screen%20Shot%202016-10-19%20at%207.06.45%20PM.png)
 
 * A GET request for a specific entry of a pillar. Here we are using the specific Platform entry as an example:
 
-![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/static/img/Screen%20Shot%202016-10-19%20at%207.06.59%20PM.png)  
+![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/app/static/img/Screen%20Shot%202016-10-19%20at%207.06.59%20PM.png)  
 
 At the end of phase one, we can say that almost all of our work is being done in the front end with the back end only housing the DB Models and the app routing.
 
