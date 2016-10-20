@@ -23,4 +23,4 @@
 
 **RESTful API:**
 ***
-*http://www.giantbomb.com/api/documentation#toc-0-5
+* http://www.giantbomb.com/api/documentation#toc-0-5
