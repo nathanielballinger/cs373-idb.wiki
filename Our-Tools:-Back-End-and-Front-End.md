@@ -1,4 +1,4 @@
-``````##The Modern Web
+##The Modern Web
 
 The modern web, web 2.0. Words that are past around a lot but what do they really mean. A traditional website serves HTML directly from a server changing based on calls directly to the server. However, that has all changed since the advent of JavaScript. Now webistes are living breathing creatures that respond to your every move and react very quickly to everything you do. 
 
@@ -11,7 +11,8 @@ This revolution took another gaint leap forward with the advent of new technolog
 
 When our website is called, Flask serves the initial index.html file, but after that Angular takes care of everything. This means that essentially our entire website is housed in the index.html file, as flask is not giving the user any more files, and Angular does not have the power to get more html files from the server. Angular uses Javascript to route by switching out the html being displayed to give the appearance of switching web pages while actually staying on the same HTML file. 
 
-`myApp.config(['$routeProvider',
+```javascript
+myApp.config(['$routeProvider',
      function($routeProvider) {
          $routeProvider.
              when('/', {
@@ -47,4 +48,5 @@ When our website is called, Flask serves the initial index.html file, but after 
              otherwise({
                  redirectTo: '/'
              });
-    }]);`
+    }]);
+```
