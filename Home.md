@@ -1,4 +1,4 @@
-**Welcome to vgidb's Wiki Page!**
+#Welcome to vgidb's Wiki Page!
 ***
 
 
