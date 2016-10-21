@@ -1,5 +1,5 @@
 ##The Problem:
-***
+
 Video games are a big industry. A BIG INDUSTRY. According to [Big Fish](https://www.bigfishgames.com/blog/2016-video-game-statistics-and-trends/) 155 Million Americans play video regularly and video games sales amounted to over $13 Billion in 2015 alone. That is a LOT of video games. American culture revolves around video games and anyone can play at any time and have great fun!
 ![Source: http://bridalguide.com/sites/default/files/blog-images/bridal-buzz/video-game-themed-weddings/rock-band/rock-band-wedding-2.jpg](http://bridalguide.com/sites/default/files/blog-images/bridal-buzz/video-game-themed-weddings/rock-band/rock-band-wedding-2.jpg)
 
