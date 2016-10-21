@@ -17,7 +17,7 @@
 9. Run `touch /var/www/cs373-idb/app/__init__.py`
 10. Run the commands `$ sudo nano /etc/apache2/sites-available/cs373-idb` and '$ sudo nano /etc/apache2/sites-available/cs373-idb.conf'
 11. Add the following code to the file to configure the virtual host changing the ServerName to your domain or cloud server's IP Address:
-    `<VirtualHost *:80>
+    ```<VirtualHost *:80>
         ServerName mywebsite.com
         ServerAdmin admin@mywebsite.com
         WSGIScriptAlias / /var/www/cs373-idb/app.wsgi
@@ -33,7 +33,7 @@
         ErrorLog ${APACHE_LOG_DIR}/error.log
         LogLevel warn
         CustomLog ${APACHE_LOG_DIR}/access.log combined
-    </VirtualHost>`
+    </VirtualHost>```
 12. Run the command `$ sudo a2ensite cs373-idb`
 13. Run `$ cd /var/www/cs373-idb
     $ sudo nano app.wsgi `
