@@ -1,4 +1,3 @@
-**NOTE: Our team is hard at work to perfect our Data Models to bring the best possible experience. Stay tuned!**
 
 In order to represent our three pillars (games, characters, platforms), we must utilize many aspects of the SQLAlchemy framework in Flask to accurately represent these relationships. There exists a many-to-many relationships between games and characters. Example: Sonic the Hedgehog is one of the many characters in the game Sonic Adventure, but Sonic also appears in multiple games. This same concept applies for games and platforms. As an example, SSX Tricky appears on multiple consoles and each console has multiple games. As above, we have used the same properties and structures to represent this relationship. 
 
@@ -21,4 +20,10 @@ In order to create our database we followed these steps:
 * We now repeat the process for platforms and games.
 
 * In order to link platforms, games, and characters we did the following: We created an array the size of the number of platforms in the database (164). We then iterated through every game in our database. For each game, we added to our platform array the Game ID in the index of the Platform ID, delimited by a '.'. We repeated the process for characters and games. Characters have an attribute 'first_appeared_in_game' so for each game we added characters that made their first appearance in that game.
+
+* Once we created the Database models we ran createBD.py to create the models. This process took about an hour. 
+
+* In order to have our API be able to deliver JSON files of an instance a database model we needed to create a serialize method to serialize our data so that jsonify could properly return a JSON for the front end to use.
+
+* First we call a method named model_to_dict that takes an instance of our database model and runs a json dump on all attributes in our model that aren't metadata and don't begin with '_' (E.g. __init__ or __repr__ or and private variables). We also created a loop to parse our games and platforms strings (because they are currently delimited with a '.'). Once we have the data serialized, it can be passed off to the API to deliver it to the front end.
 
