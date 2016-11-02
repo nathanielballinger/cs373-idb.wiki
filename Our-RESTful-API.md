@@ -32,7 +32,9 @@ There are two types of GET requests:
 
 * A GET request for a specific entry of a pillar. Here we are using the specific Platform entry as an example:
 
-![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/app/static/img/Screen%20Shot%202016-10-19%20at%207.06.59%20PM.png)  
+![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/app/static/img/Screen%20Shot%202016-10-19%20at%207.06.59%20PM.png)
+
+  
 
 Our goal at Team KANCE is to provide the user with all of the information that you desire how they want it and as efficiently as possible. In order to do this, we are building a RESTful API for the client. Via an [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) GET request, they can receive a [JSON](http://www.json.org/) object containing all of the data that pertains to their favorite character, game, or platform. We are in the beginning stages of designing this API but here is a json example that you can expect in the future:
     
