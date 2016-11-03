@@ -27,8 +27,6 @@ In order to create our database we followed these steps:
 
 * First we call a method named model_to_dict that takes an instance of our database model and runs a json dump on all attributes in our model that aren't metadata and don't begin with '_' (E.g. __init__ or __repr__ or and private variables). We also created a loop to parse our games and platforms strings (because they are currently delimited with a '.'). Once we have the data serialized, it can be passed off to the API to deliver it to the front end.
 
-**Here are some tips that we learned along the way that will make your life easier when working with SQLAlchemy:**
-
 * When you want to first create or update all of the database models use the commands:
      `db.drop_all()`
   and
