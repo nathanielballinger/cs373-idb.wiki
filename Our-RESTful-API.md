@@ -3,20 +3,20 @@ We are using Flask to route the GET requests and are returning a JSON object con
 1. "/api/"
    This is the root get request. It simply returns a JSON file that maps our the possible GET requests that can be performed (i.e. /games/, /platforms/, /characters/)
 
-2. "/api/games"
-  This request will return a JSON file of the all the games in our database
+2. "/api/games/offset/<offset>"
+  This request will return a JSON file of a batch of 25 games in our database at a specified offset. The method for acquiring the batch has been outlined below. 
 
 3. "/api/games/<id>"
    This requests returns a JSON of file the game with the given id  
 
-4. "/api/characters"
-  This request will return a JSON file of the all the characters in our database
+4. "/api/characters/offset/<offset>"
+  This request will return a JSON file of a batch of 25 characters in our database at a specified offset. The method for acquiring the batch has been outlined below.
 
 5. "/api/characters/<id>"
    This requests returns a JSON file of the character with the given id 
  
-4. "/api/platforms"
-  This request will return a JSON file of the all the platforms in our database
+4. "/api/platforms/offset/<offset>"
+  This request will return a JSON file of a batch of 25 platforms in our database at a specified offset. The method for acquiring the batch has been outlined below.
 
 5. "/api/platforms/<id>"
    This requests returns a JSON file of the platform with the given id   
