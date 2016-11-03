@@ -65,35 +65,27 @@ The purpose of this code is to loop through all of our entries in the database u
         def api_characters_id(id):
 	    return jsonify(Character.query.get(id).serialize())`
 
-Our goal at Team KANCE is to provide the user with all of the information that you desire how they want it and as efficiently as possible. In order to do this, we are building a RESTful API for the client. Via an [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) GET request, they can receive a [JSON](http://www.json.org/) object containing all of the data that pertains to their favorite character, game, or platform. We are in the beginning stages of designing this API but here is a json example that you can expect in the future:
-    
-    `[
-            {
-                "name": "Sonic Adventure 2 Battle",
-                "release_date": "6-15-1994,
-                "characters": [
-                    {
-                        "name": "Sonic the hedgehog",
-                        "gender": "male"
-                    }, {
-                        "name": "Amy Rose",
-                        "gender": "female"
-                    }, {
-                        "name": "Myles Tails Prower",
-                        "gender": "male"
-                    
-                    }
-                ],
-                "platforms": [
-                    {
-                        "name": "nintendo gamecube",
-                        "abbreviation": "GBA",
-                        "original release price": 250
-                    }
-                ]
-                
-            }
-        ]`
+Here is an example of this type of request:
+
+[vgidb.me/api/platforms/44](vgidb.me/api/platforms/44) will return the following JSON object
+
+      `{
+         "aliases": null,
+         "birthday": null,
+         "deck": "A playable character and member of the H.U.N.T. team in Rise of the Triad. The only playable             character in the Shareware version, and therefore the only playable character the majority of players are familiar with. ",
+         "description": "<br/>",
+         "first_appeared_in_game": 5403,
+         "gender": 1,
+         "id": 44,
+         "medium_image": "http://www.giantbomb.com/api/image/scale_medium/1379169-rott_char1.png",
+         "name": "Taradino Cassatt",
+         "site_detail_url": "http://www.giantbomb.com/taradino-cassatt/3005-44/",
+         "tiny_image": "http://www.giantbomb.com/api/image/square_mini/1379169-rott_char1.png"
+      }`
+
+This call is much more easy to understand. Given an ID we simply made a database request to our pillar with that ID. Our serialize method, outlined in our Database Page, return a dictionary of all of the column for a given entry.
+
+
 
 We will be documenting our API using [Apiary](https://apiary.io/)
 
