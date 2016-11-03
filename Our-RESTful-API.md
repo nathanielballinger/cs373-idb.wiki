@@ -21,6 +21,7 @@ We are using Flask to route the GET requests and are returning a JSON object con
 5. "/api/platforms/<id>"
    This requests returns a JSON file of the platform with the given id   
 
+**In Phase 1 we used GET requests to static JSON objects as follows**
 
 Where 2-6 have the GET method associated with them.
 
@@ -35,6 +36,34 @@ There are two types of GET requests:
 ![GitHub](https://github.com/nathanielballinger/cs373f-idb/blob/dev/app/static/img/Screen%20Shot%202016-10-19%20at%207.06.59%20PM.png)
 
   
+**In phase two we have implemented calls to our database for each API request**
+
+        `@app.route('/api/characters/offset/<offset>')
+         def api_characters_offset(offset):
+	      dict_p = {}
+	      target = 25*(int(offset)-1)
+	      counter = 0
+	      found = 1
+	      for i in range (0,600000):
+		  game = Character.query.get(i)
+		  if game is None:
+			continue
+		  if counter < target:
+			counter+=1
+			continue
+		  dict_p[game.name] = game.serialize_table()
+		  if found >= 25:
+			break
+		  found +=1
+	      return jsonify(dict_p)`
+
+The purpose of this code is to loop through all of our entries in the database until we arrive at where the next offset will start. We had to do this manually because in the giantbomb API there were missing ID's for each pillar so 25 entries on a batch may not be +25 in an ID counter. Once we reached our starting point we found 25 results, added them to a dictionary, and returned a JSON result. Our serialize_table() function in each class takes an instance of a database entry and returns a dictionary of what we will be outputting in our pillar level table.
+
+**For individual API calls we did the following:**
+
+       `@app.route('/api/characters/<id>')
+        def api_characters_id(id):
+	    return jsonify(Character.query.get(id).serialize())`
 
 Our goal at Team KANCE is to provide the user with all of the information that you desire how they want it and as efficiently as possible. In order to do this, we are building a RESTful API for the client. Via an [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) GET request, they can receive a [JSON](http://www.json.org/) object containing all of the data that pertains to their favorite character, game, or platform. We are in the beginning stages of designing this API but here is a json example that you can expect in the future:
     
