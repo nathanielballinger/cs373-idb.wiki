@@ -38,25 +38,16 @@ There are two types of GET requests:
   
 **In phase two we have implemented calls to our database for each API request**
 
-        `@app.route('/api/characters/offset/<offset>')
-         def api_characters_offset(offset):
-	      dict_p = {}
-	      target = 25*(int(offset)-1)
-	      counter = 0
-	      found = 1
-	      for i in range (0,600000):
-		  game = Character.query.get(i)
-		  if game is None:
-			continue
-		  if counter < target:
-			counter+=1
-			continue
-		  dict_p[game.name] = game.serialize_table()
-		  if found >= 25:
-			break
-		  found +=1
-	      return jsonify(dict_p)`
-
+        `@app.route('/api/games/offset/<offset>')
+        def api_games_offset(offset):
+	     games_list = []
+	     target = 25*(int(offset)-1)
+	     counter = 0
+	     found = 1
+	     games = Game.query.order_by(Game.id).limit(25).offset(target).all();
+	     for game in games:
+		games_list.append(game.serialize_table())
+	     return jsonify(games_list)`
 The purpose of this code is to loop through all of our entries in the database until we arrive at where the next offset will start. We had to do this manually because in the giantbomb API there were missing ID's for each pillar so 25 entries on a batch may not be +25 in an ID counter. Once we reached our starting point we found 25 results, added them to a dictionary, and returned a JSON result. Our serialize_table() function in each class takes an instance of a database entry and returns a dictionary of what we will be outputting in our pillar level table.
 
 **For individual API calls we did the following:**
