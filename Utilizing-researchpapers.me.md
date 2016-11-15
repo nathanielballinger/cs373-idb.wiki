@@ -1,1 +1,1 @@
-Insert text here
+Our website utilizes the API of another group in order to bolster our content. We are using [researchpapers.me](researchpapers.me), the database for scientific research articles created by Addison Juarez, Charles Tian, Ryan Shea, Lior Vansteenkiste, and Eric Erickson. 
