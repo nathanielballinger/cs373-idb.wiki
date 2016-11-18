@@ -11,19 +11,25 @@ At the end of a sprint, the team conducts a sprint review where each member disc
 
 For the project, we created 10 user stories that reflect actual user stories developed in an agile methodology. These user stories are derived from the business requirements of the product owner. We did not develop these user stories until phase 3, so most of them are done in retrospect.
 
-- As a user, I want to explore the technical challenges of the developer on a Github wiki page. Estimated time to completion: 13 hours
-			
-- As a user, I want to dynamically link from one category while I'm exploring one entry. Estimated time to completion: 5 hours.
-			
-- As a user, I want to be able to see more than 3 entries in each category; I want a website that dynamically loads from a database. Estimated time to completion: 13 hours
-	
-- As a user, I can learn more about the creators of the site on an About page. Estimated time to completion: 5 hours
+*As a user, I want to explore the technical challenges of the developer on a Github wiki page. Estimated Time: 13 hours.	Time to decide: 00:00:12
 		
-- As a user, I want an aesthetically pleasing website: Estimated time to completion: 5 hours	
-
--As a user, I want to be able to sort the table by each of the columns. Estimated time to completion: 3 hours		
-
--As a user, I want to browse by Games, Characters or Platforms, and see a small amount of information about each of those as I'm browsing. Estimated time to completion: 13 hours.
+*As a user, I want to dynamically link from one category while I'm exploring one entry. Estimated Time: 5 hours. Time to decide: 00:00:23
+		
+*As a user, I want to be able to see more than 3 entries in each category; I want a website that dynamically loads from a database. Estimated Time: 13 hours. Time to Decide: 00:00:51
+		
+*As a user, I can learn more about the creators of the site on an About page. Estimated Time: 5 hours. Time to decide: 00:00:22
+		
+*As a user, I want an aesthetically pleasing website. Estimated Time: 8 hours.	Time to decide: 00:01:20
+		
+*As a user, I want to be able to sort the table by each of the column. Estimated time: 3 hours. Time to decide:	00:00:27
+		
+*As a user, I want to browse by Games, Characters or Platforms, and see a small amount of information about each of those as I'm browsing Estimated Time: 13 hours. Time to decide: 00:00:38
+		
+*As a user, I want to be able to learn more information about a specific Game, Character or Platform when I select it. Estimated time: 8 hours. Time to decide: 00:01:15
+		
+*As a user, I want an API that I can interact with and adapt to my own code. I want it to be understandable and useful.	Estimated time: 5 hours. Time to decide: 00:00:51
+		
+*As a user, I want to have a search function to find Games, Platforms and Characters that I'm interested in Estimated time: 5 hours. Time to decide: 00:00:54	
 
 ##The Voting Process
 
