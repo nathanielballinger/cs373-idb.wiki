@@ -4,8 +4,4 @@ On the homepage, you can search for any platform, game, or character. Our algori
 
 On the top of every page, in addition, there is a search bar. We added it to the index.html which is the main page of our single page app. For both of these, you can specify what pillar you want to search from.
 
-For our searching algorithm we are highlighting our results and indicating whether or not we have an 'and' or 'or' result. We are ordering by the 'and' results first and 'or' results second.
-
-
-
-**OUTLINE SEACH ALGORITHM HERE
+A big obstacle in implementing the search was allowing multi-word searches to default to 'or' searches. The [SQLAlchemy-Searchable](https://sqlalchemy-searchable.readthedocs.io/en/latest/) library defaults multi-word searches to 'and' so we needed to parse the input from the search before sending it to the library. The way we worked around it is by adding virtual 'or's between each word since the library has built-in functionality to deal with explicit 'or's. Then we manually determined for each result if the search matched all the words in the name, or only some of them, allowing us to sort and put all the 'and' results before the 'or' results. 
